@@ -1,0 +1,72 @@
+.container{
+    width:40%;
+    height:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto;
+    background: linear-gradient(90deg, #C8AAAA, #D69ADE); 
+    border:1px solid #574964;
+    border-radius:10px;
+        box-shadow: 5px 5px 10px #332D56;
+
+}
+.taskcontainer{
+    width:90%;
+    height:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+.view-list{
+    width:90%;
+    height:auto;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+    
+}
+.list-item{
+    width:15%;
+    margin:2px;
+}
+.list-item1{
+    width:60%;
+    margin:2px;
+}
+.add{
+    width:95%;
+    height:40px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+}
+button{
+
+    height:70%;
+    background: linear-gradient(90deg, #C8AAAA, #D69ADE); 
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+button:hover{
+    background-color:#C8AAAA;
+}
+.task-count{
+    width:45%;
+}
+.count{
+    width:100%;
+    background-color: white;
+    font-size: small;
+    border-radius: 10px;
+    margin:10px 0;
+    padding:10px;
+    border-bottom: 1px solid #332D56 ;
+    box-shadow: 5px 5px 10px  blanchedalmond;
+}

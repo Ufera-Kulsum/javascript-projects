@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container" class="container">
+      <div class="box1">
+        <div id="add-std" class="item">
+          <form id="add-form">
+            <input
+              type="text"
+              id="a-name"
+              placeholder="Enter student name"
+              required
+            /><br /><br />
+            <input
+              type="number"
+              id="a-age"
+              placeholder="Enter student age"
+              required
+            /><br /><br />
+            <input
+              type="text"
+              id="a-course"
+              placeholder="Enter student course"
+              required
+            /><br /><br />
+            <button type="submit" class="btn" style="background-color: #fdacac">
+              Add student
+            </button>
+          </form>
+        </div>
+        <div id="remove-std" class="item">
+          <p>enter the details of the student to delete:</p>
+          <form id="remove-form">
+            <input
+              type="text"
+              id="r-name"
+              placeholder="Enter name to remove"
+              required
+            /><br /><br />
+            <input
+              type="text"
+              id="r-course"
+              placeholder="Enter course of the student"
+              required
+            /><br /><br />
+            <button type="submit" class="btn" style="background-color: #b0db9c">
+              Remove student
+            </button>
+          </form>
+        </div>
+        <div id="search-std" class="item">
+          <p>enter the details to search</p>
+          <form id="search-form">
+            <input
+              type="text"
+              id="s-name"
+              placeholder="Enter name to search"
+              required
+            /><br /><br />
+            <button type="submit" class="btn" style="background-color: #ffcf9d">
+              Search student
+            </button>
+          </form>
+
+          <ul class="s-list" id="search-list"></ul>
+        </div>
+      </div>
+      <div class="box">
+        <div id="std-list" class="item">
+          <ul id="s-list" class="s-list"></ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

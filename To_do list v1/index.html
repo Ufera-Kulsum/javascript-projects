@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/YOUR_KIT_ID.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container" id="box">
+      <header><h1>TO DO List</h1></header>
+      <div class="taskcontainer" id="taskcontainer"></div>
+      <div class="add" id="add">
+        <div id="add-form">
+          <input
+            style="width: 90%; padding: 5px; border-radius: 10px"
+            type="text"
+            id="task-input"
+            placeholder="Enter a new task"
+          />
+        </div>
+        <button id="add-button"><i class="fa-solid fa-circle-plus"></i></button>
+      </div>
+      <div class="task-count">
+        <p id="count-task" class="count"></p>
+        <p id="complete-task" class="count"></p>
+        <p id="pending-task" class="count"></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
